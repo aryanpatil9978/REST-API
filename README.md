@@ -209,7 +209,3 @@ This project helped strengthen my understanding of:
 * Backend Development Best Practices
 
 ---
-
-## License
-
-This project is developed for educational and learning purposes.
